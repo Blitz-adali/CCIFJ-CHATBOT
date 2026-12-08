@@ -4,6 +4,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Local credentials are never part of the source tree.
+.env
+
 # C extensions
 *.so
 
